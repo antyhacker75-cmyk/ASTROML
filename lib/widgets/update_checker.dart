@@ -23,7 +23,7 @@ class UpdateChecker extends StatefulWidget {
 
 class _UpdateCheckerState extends State<UpdateChecker> with WidgetsBindingObserver {
   static const _channel = MethodChannel('com.astroml.dev/updater');
-  static const _updateBase = 'https://astroml-update-server.terencesimbre075.workers.dev';
+  static const _updateBase = 'https://astroml-update-server.mlbbat.workers.dev';
 
   bool _checking = false;
   bool _downloading = false;
