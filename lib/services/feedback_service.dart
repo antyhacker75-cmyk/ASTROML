@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 class FeedbackService {
   // Deploy backend/telegram-feedback-worker.js and put its HTTPS URL here.
   // Never place a Telegram bot token in the Android application.
-  static const String endpoint = 'https://astroml-feedback.mlat.workers.dev/';
+  static const String endpoint = 'https://astroml-feedback.mlbbat.workers.dev/';
 
   static const MethodChannel _deviceChannel = MethodChannel('com.astroml.dev/updater');
 
